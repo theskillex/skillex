@@ -51,7 +51,7 @@
     "@skillex/shared": "workspace:*",
     "@types/pg": "^8.20.0",
     "better-auth": "^1.7.28",
-    "bullmq": "^5.79.0",
+    "bullmq": "^6.7.10",
     "dotenv": "^17.4.2",
     "ioredis": "^5.10.1",
     "livekit-server-sdk": "^2.15.1",
